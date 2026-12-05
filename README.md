@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 281 | 105 | 155 | 21 |
+| 282 | 105 | 156 | 21 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 8 days | 8 days | 155 |
+| 1 days | 8 days | 156 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-09 | 1 |
 | 2026-11-10 | 1 |
 | 2026-11-11 | 4 |
 | 2026-11-13 | 3 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-11-23 | 3 |
 | 2026-11-24 | 3 |
 | 2026-11-25 | 1 |
+| 2026-12-03 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 145 | 52% |
+| Array | 146 | 52% |
 | Dynamic Programming | 45 | 16% |
+| Two Pointers | 45 | 16% |
 | String | 44 | 16% |
-| Two Pointers | 44 | 16% |
 | Hash Table | 39 | 14% |
-| Sorting | 38 | 14% |
+| Sorting | 38 | 13% |
 | Depth-First Search | 33 | 12% |
-| Binary Search | 31 | 11% |
+| Binary Search | 32 | 11% |
 | Math | 29 | 10% |
 | Binary Tree | 28 | 10% |
 
@@ -51,11 +51,11 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 3 |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 148 |
+| [Array](Topics/array/) | 149 |
 | [Backtracking](Topics/backtracking/) | 10 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
-| [Binary Search](Topics/binary-search/) | 31 |
+| [Binary Search](Topics/binary-search/) | 32 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 28 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
@@ -139,7 +139,7 @@ Contains topicwise list of solved problems.
 | [Topological Sort](Topics/topological-sort/) | 3 |
 | [Tree](Topics/tree/) | 28 |
 | [Trie](Topics/trie/) | 3 |
-| [Two Pointers](Topics/two-pointers/) | 44 |
+| [Two Pointers](Topics/two-pointers/) | 45 |
 | [Union-Find](Topics/union-find/) | 9 |
 | [Z Algorithm](Topics/z-algorithm/) | 3 |
 <!---LeetHub Summary End-->
