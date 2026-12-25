@@ -5,8 +5,28 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-25T01:38:30.213Z",
+  "updatedAt": "2026-12-25T01:39:01.659Z",
   "problems": [
+    {
+      "frontendId": "187",
+      "title": "Repeated DNA Sequences",
+      "slug": "repeated-dna-sequences",
+      "problemName": "0187-repeated-dna-sequences",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/repeated-dna-sequences/",
+      "folderPath": "JavaScript/0187-repeated-dna-sequences/",
+      "readmePath": "JavaScript/0187-repeated-dna-sequences/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0187-repeated-dna-sequences.java",
+          "path": "JavaScript/0187-repeated-dna-sequences/0187-repeated-dna-sequences.java",
+          "sha": "56b668ce225515effe83945e0a1d2a57124b8f2a",
+          "lastSyncedAt": "2026-12-25T01:39:01.659Z"
+        }
+      ]
+    },
     {
       "frontendId": "1838",
       "title": "Frequency of the Most Frequent Element",
