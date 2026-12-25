@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "dynamic-programming",
+    "name": "Dynamic Programming",
+    "tagId": "13"
+  },
+  "updatedAt": "2026-12-25T01:36:53.727Z",
+  "problems": [
+    {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "problemName": "0053-maximum-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+      "folderPath": "JavaScript/0053-maximum-subarray/",
+      "readmePath": "JavaScript/0053-maximum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0053-maximum-subarray.java",
+          "path": "JavaScript/0053-maximum-subarray/0053-maximum-subarray.java",
+          "sha": "2f0b1898bbbe085b9378d576bd294536cb665ebc",
+          "lastSyncedAt": "2026-12-25T01:36:53.727Z"
+        }
+      ]
+    }
+  ]
+}
