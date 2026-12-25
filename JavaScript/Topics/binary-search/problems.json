@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-25T01:38:20.425Z",
+  "updatedAt": "2026-12-25T01:38:30.213Z",
   "problems": [
     {
       "frontendId": "33",
@@ -124,6 +124,26 @@
           "path": "JavaScript/0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.java",
           "sha": "6700cbc19674c6ef90329e20d4f32d763069fb2a",
           "lastSyncedAt": "2026-12-25T01:37:44.251Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1838",
+      "title": "Frequency of the Most Frequent Element",
+      "slug": "frequency-of-the-most-frequent-element",
+      "problemName": "1838-frequency-of-the-most-frequent-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/frequency-of-the-most-frequent-element/",
+      "folderPath": "JavaScript/1838-frequency-of-the-most-frequent-element/",
+      "readmePath": "JavaScript/1838-frequency-of-the-most-frequent-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1838-frequency-of-the-most-frequent-element.java",
+          "path": "JavaScript/1838-frequency-of-the-most-frequent-element/1838-frequency-of-the-most-frequent-element.java",
+          "sha": "7dcbb5b4471491e9f2ca11f53d52a2bf4ae17a6d",
+          "lastSyncedAt": "2026-12-25T01:38:30.213Z"
         }
       ]
     }
