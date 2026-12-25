@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-25T01:36:53.727Z",
+  "updatedAt": "2026-12-25T01:40:05.719Z",
   "problems": [
     {
       "frontendId": "53",
@@ -24,6 +24,26 @@
           "path": "JavaScript/0053-maximum-subarray/0053-maximum-subarray.java",
           "sha": "2f0b1898bbbe085b9378d576bd294536cb665ebc",
           "lastSyncedAt": "2026-12-25T01:36:53.727Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2945",
+      "title": "Find Maximum Non-decreasing Array Length",
+      "slug": "find-maximum-non-decreasing-array-length",
+      "problemName": "2945-find-maximum-non-decreasing-array-length",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-maximum-non-decreasing-array-length/",
+      "folderPath": "JavaScript/2945-find-maximum-non-decreasing-array-length/",
+      "readmePath": "JavaScript/2945-find-maximum-non-decreasing-array-length/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2945-find-maximum-non-decreasing-array-length.java",
+          "path": "JavaScript/2945-find-maximum-non-decreasing-array-length/2945-find-maximum-non-decreasing-array-length.java",
+          "sha": "c8e45013aff9927c09ed3a0608a32da56e1ea64d",
+          "lastSyncedAt": "2026-12-25T01:40:05.719Z"
         }
       ]
     }
