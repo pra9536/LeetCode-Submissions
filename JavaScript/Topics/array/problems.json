@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-25T01:40:05.719Z",
+  "updatedAt": "2026-12-25T01:47:05.792Z",
   "problems": [
+    {
+      "frontendId": "1",
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "problemName": "0001-two-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum/",
+      "folderPath": "JavaScript/0001-two-sum/",
+      "readmePath": "JavaScript/0001-two-sum/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0001-two-sum.js",
+          "path": "JavaScript/0001-two-sum/0001-two-sum.js",
+          "sha": "bf474d1ab6ca2df3c8ea56d2c5f5b3d766de9848",
+          "lastSyncedAt": "2026-12-25T01:47:05.792Z"
+        }
+      ]
+    },
     {
       "frontendId": "33",
       "title": "Search in Rotated Sorted Array",
