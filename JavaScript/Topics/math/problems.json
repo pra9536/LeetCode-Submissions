@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "math",
+    "name": "Math",
+    "tagId": "8"
+  },
+  "updatedAt": "2026-12-25T01:37:58.924Z",
+  "problems": [
+    {
+      "frontendId": "69",
+      "title": "Sqrt(x)",
+      "slug": "sqrtx",
+      "problemName": "0069-sqrtx",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sqrtx/",
+      "folderPath": "JavaScript/0069-sqrtx/",
+      "readmePath": "JavaScript/0069-sqrtx/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0069-sqrtx.java",
+          "path": "JavaScript/0069-sqrtx/0069-sqrtx.java",
+          "sha": "1a964a5bfb86fa65a00d7b716c469a99f4181a23",
+          "lastSyncedAt": "2026-12-25T01:37:58.924Z"
+        }
+      ]
+    }
+  ]
+}
