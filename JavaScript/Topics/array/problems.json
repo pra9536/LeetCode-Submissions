@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-25T01:39:37.122Z",
+  "updatedAt": "2026-12-25T01:39:56.743Z",
   "problems": [
     {
       "frontendId": "33",
@@ -84,6 +84,26 @@
           "path": "JavaScript/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
           "sha": "488fb073ad73a002fd17d1e06a09d6925ba4c220",
           "lastSyncedAt": "2026-12-25T01:37:29.238Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "219",
+      "title": "Contains Duplicate II",
+      "slug": "contains-duplicate-ii",
+      "problemName": "0219-contains-duplicate-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate-ii/",
+      "folderPath": "JavaScript/0219-contains-duplicate-ii/",
+      "readmePath": "JavaScript/0219-contains-duplicate-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0219-contains-duplicate-ii.java",
+          "path": "JavaScript/0219-contains-duplicate-ii/0219-contains-duplicate-ii.java",
+          "sha": "e949ebbcd0ac3b134cebb14a60d515308c3f2261",
+          "lastSyncedAt": "2026-12-25T01:39:56.743Z"
         }
       ]
     },
