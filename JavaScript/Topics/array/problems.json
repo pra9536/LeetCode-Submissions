@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-25T01:37:29.238Z",
+  "updatedAt": "2026-12-25T01:37:44.251Z",
   "problems": [
     {
       "frontendId": "53",
@@ -44,6 +44,26 @@
           "path": "JavaScript/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
           "sha": "488fb073ad73a002fd17d1e06a09d6925ba4c220",
           "lastSyncedAt": "2026-12-25T01:37:29.238Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "540",
+      "title": "Single Element in a Sorted Array",
+      "slug": "single-element-in-a-sorted-array",
+      "problemName": "0540-single-element-in-a-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+      "folderPath": "JavaScript/0540-single-element-in-a-sorted-array/",
+      "readmePath": "JavaScript/0540-single-element-in-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0540-single-element-in-a-sorted-array.java",
+          "path": "JavaScript/0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.java",
+          "sha": "6700cbc19674c6ef90329e20d4f32d763069fb2a",
+          "lastSyncedAt": "2026-12-25T01:37:44.251Z"
         }
       ]
     }
