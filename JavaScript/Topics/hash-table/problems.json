@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-25T01:39:47.256Z",
+  "updatedAt": "2026-12-25T01:39:56.743Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,26 @@
           "path": "JavaScript/0187-repeated-dna-sequences/0187-repeated-dna-sequences.java",
           "sha": "56b668ce225515effe83945e0a1d2a57124b8f2a",
           "lastSyncedAt": "2026-12-25T01:39:01.659Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "219",
+      "title": "Contains Duplicate II",
+      "slug": "contains-duplicate-ii",
+      "problemName": "0219-contains-duplicate-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate-ii/",
+      "folderPath": "JavaScript/0219-contains-duplicate-ii/",
+      "readmePath": "JavaScript/0219-contains-duplicate-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0219-contains-duplicate-ii.java",
+          "path": "JavaScript/0219-contains-duplicate-ii/0219-contains-duplicate-ii.java",
+          "sha": "e949ebbcd0ac3b134cebb14a60d515308c3f2261",
+          "lastSyncedAt": "2026-12-25T01:39:56.743Z"
         }
       ]
     },
