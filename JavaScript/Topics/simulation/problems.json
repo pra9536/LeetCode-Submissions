@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "simulation",
+    "name": "Simulation",
+    "tagId": "61055"
+  },
+  "updatedAt": "2026-12-27T14:59:53.485Z",
+  "problems": [
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "JavaScript/3894-traffic-signal-color/",
+      "readmePath": "JavaScript/3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3894-traffic-signal-color.js",
+          "path": "JavaScript/3894-traffic-signal-color/3894-traffic-signal-color.js",
+          "sha": "029d08cb0bad465efe34280d6ab7940f9c8c67b5",
+          "lastSyncedAt": "2026-12-27T14:59:53.485Z"
+        }
+      ]
+    }
+  ]
+}
