@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-27T15:34:53.491Z",
+  "updatedAt": "2026-12-27T15:45:10.909Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,14 @@
           "path": "JavaScript/0008-string-to-integer-atoi/0008-string-to-integer-atoi.java",
           "sha": "c0e6ae2dbe47a55c91b572ac056d7b9702c64ece",
           "lastSyncedAt": "2026-12-27T15:34:53.491Z"
+        },
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0008-string-to-integer-atoi.js",
+          "path": "JavaScript/0008-string-to-integer-atoi/0008-string-to-integer-atoi.js",
+          "sha": "539e2d27107c9e6319f383d31e839fe91808a81c",
+          "lastSyncedAt": "2026-12-27T15:45:10.909Z"
         }
       ]
     },
