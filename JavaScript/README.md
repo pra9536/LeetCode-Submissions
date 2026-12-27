@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 17 | 6 | 10 | 1 |
+| 18 | 7 | 10 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 2 days | 13 |
+| 1 days | 2 days | 14 |
 
 | Date | Problems |
 | --- | ---: |
@@ -28,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-11-25 | 1 |
 | 2026-11-26 | 1 |
 | 2026-12-25 | 3 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 12 | 71% |
-| Binary Search | 8 | 47% |
-| Hash Table | 6 | 35% |
-| Sliding Window | 5 | 29% |
-| Dynamic Programming | 3 | 18% |
-| Divide and Conquer | 2 | 12% |
-| Prefix Sum | 2 | 12% |
-| Sorting | 2 | 12% |
-| String | 2 | 12% |
-| Binary Search Tree | 1 | 6% |
+| Array | 12 | 67% |
+| Binary Search | 8 | 44% |
+| Hash Table | 6 | 33% |
+| Sliding Window | 5 | 28% |
+| Dynamic Programming | 3 | 17% |
+| String | 3 | 17% |
+| Divide and Conquer | 2 | 11% |
+| Math | 2 | 11% |
+| Prefix Sum | 2 | 11% |
+| Sorting | 2 | 11% |
 
 ## Topics
 
@@ -60,17 +61,18 @@ Contains topicwise list of solved problems.
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 5 |
 | [Interactive](Topics/interactive/) | 1 |
-| [Math](Topics/math/) | 1 |
+| [Math](Topics/math/) | 2 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Queue](Topics/queue/) | 1 |
 | [Rolling Hash](Topics/rolling-hash/) | 1 |
+| [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 5 |
 | [Sorting](Topics/sorting/) | 1 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 2 |
+| [String](Topics/string/) | 3 |
 | [Tree](Topics/tree/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 1 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
