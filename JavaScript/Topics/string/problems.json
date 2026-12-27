@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-27T14:59:53.485Z",
+  "updatedAt": "2026-12-27T15:34:53.491Z",
   "problems": [
     {
       "frontendId": "3",
@@ -24,6 +24,26 @@
           "path": "JavaScript/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java",
           "sha": "d551da487935b57c3d9d393aec787503ef005912",
           "lastSyncedAt": "2026-12-25T01:39:47.256Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "8",
+      "title": "String to Integer (atoi)",
+      "slug": "string-to-integer-atoi",
+      "problemName": "0008-string-to-integer-atoi",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/string-to-integer-atoi/",
+      "folderPath": "JavaScript/0008-string-to-integer-atoi/",
+      "readmePath": "JavaScript/0008-string-to-integer-atoi/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0008-string-to-integer-atoi.java",
+          "path": "JavaScript/0008-string-to-integer-atoi/0008-string-to-integer-atoi.java",
+          "sha": "c0e6ae2dbe47a55c91b572ac056d7b9702c64ece",
+          "lastSyncedAt": "2026-12-27T15:34:53.491Z"
         }
       ]
     },
