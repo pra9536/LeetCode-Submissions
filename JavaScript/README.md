@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 18 | 7 | 10 | 1 |
+| 19 | 7 | 11 | 1 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-11-25 | 1 |
 | 2026-11-26 | 1 |
 | 2026-12-25 | 3 |
-| 2026-12-27 | 1 |
+| 2026-12-27 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 12 | 67% |
-| Binary Search | 8 | 44% |
-| Hash Table | 6 | 33% |
-| Sliding Window | 5 | 28% |
-| Dynamic Programming | 3 | 17% |
-| String | 3 | 17% |
+| Array | 12 | 63% |
+| Binary Search | 8 | 42% |
+| Hash Table | 6 | 32% |
+| Sliding Window | 5 | 26% |
+| String | 4 | 21% |
+| Dynamic Programming | 3 | 16% |
 | Divide and Conquer | 2 | 11% |
 | Math | 2 | 11% |
 | Prefix Sum | 2 | 11% |
@@ -72,7 +72,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 5 |
 | [Sorting](Topics/sorting/) | 1 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 3 |
+| [String](Topics/string/) | 4 |
 | [Tree](Topics/tree/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 1 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
